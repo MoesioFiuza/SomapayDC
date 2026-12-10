@@ -1,0 +1,25 @@
+.ji-i {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  background: currentColor;
+  -webkit-mask: var(--ji-mask) center / contain no-repeat;
+  mask: var(--ji-mask) center / contain no-repeat;
+}
+
+.ji-i-lg {
+  width: 24px;
+  height: 24px;
+  flex-basis: 24px;
+}
+
+.ji-i-mark { --ji-mask: url("/assets/icons/mark.svg"); color: var(--ji-primary); }
+.ji-i-layout { --ji-mask: url("/assets/icons/layout.svg"); }
+.ji-i-building { --ji-mask: url("/assets/icons/building.svg"); }
+.ji-i-map { --ji-mask: url("/assets/icons/map.svg"); }
+.ji-i-clock { --ji-mask: url("/assets/icons/clock.svg"); }
+.ji-i-file { --ji-mask: url("/assets/icons/file.svg"); }
+.ji-i-cross { --ji-mask: url("/assets/icons/cross.svg"); }
+.ji-i-shield { --ji-mask: url("/assets/icons/shield.svg"); }
+.ji-i-panel { --ji-mask: url("/assets/icons/panel.svg"); }

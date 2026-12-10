@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jusbr-analises"
+version = "0.1.0"
+description = "Análises da capa Jus BR e futuro painel. Leitura agregada; tratamento em Python."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "EXE-CAGECE análises" }]
+dependencies = [
+  "pandas>=2.2",
+  "sqlalchemy>=2.0",
+  "psycopg2-binary>=2.9",
+  "python-dotenv>=1.0",
+  "plotly>=5.24",
+]
+
+[project.optional-dependencies]
+notebook = ["jupyterlab>=4.0", "ipykernel>=6.29"]
+dash = ["dash>=2.18"]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

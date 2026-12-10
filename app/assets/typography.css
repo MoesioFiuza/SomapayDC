@@ -1,0 +1,49 @@
+.ji-title {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 650;
+  letter-spacing: -0.04em;
+  color: var(--ji-text);
+  line-height: 1.15;
+}
+
+.ji-kicker {
+  margin: 0 0 var(--ji-space-1);
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ji-text-2);
+}
+
+.ji-lede {
+  margin: 6px 0 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ji-text-2);
+  max-width: 68ch;
+}
+
+.ji-meta {
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--ji-text-3);
+}
+
+.ji-num {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+.ji-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: var(--ji-space-2);
+  font-size: 13px;
+  color: var(--ji-text-2);
+}
+
+.ji-breadcrumb strong {
+  color: var(--ji-text);
+  font-weight: 600;
+}

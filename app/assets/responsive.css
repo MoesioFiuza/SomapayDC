@@ -1,0 +1,34 @@
+@media (max-width: 900px) {
+  .ji-shell,
+  html.ji-sidebar-collapsed .ji-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .ji-sidebar {
+    position: relative;
+    height: auto;
+    max-height: none;
+  }
+
+  html.ji-sidebar-collapsed .ji-brand-name,
+  html.ji-sidebar-collapsed .ji-nav-label,
+  html.ji-sidebar-collapsed .ji-nav-group-title,
+  html.ji-sidebar-collapsed .ji-sidebar-foot {
+    display: block;
+  }
+
+  .ji-kpis-primary,
+  .ji-kpis-secondary {
+    grid-template-columns: 1fr;
+  }
+
+  .ji-main {
+    overflow-x: hidden;
+  }
+}
+
+@media (min-width: 1280px) and (max-width: 1919px) {
+  .ji-kpi-value {
+    font-size: 30px;
+  }
+}

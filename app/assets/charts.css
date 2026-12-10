@@ -1,0 +1,16 @@
+.modebar {
+  top: 4px !important;
+  right: 8px !important;
+}
+
+.modebar-btn path {
+  fill: var(--ji-text-3) !important;
+}
+
+.js-plotly-plot .plotly .main-svg {
+  background: transparent !important;
+}
+
+.hoverlayer .hovertext path {
+  stroke: var(--ji-border) !important;
+}

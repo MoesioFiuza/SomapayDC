@@ -1,0 +1,97 @@
+:root,
+html[data-theme="light"] {
+  color-scheme: light;
+  --ji-bg: #f4f6fa;
+  --ji-surface: #ffffff;
+  --ji-elevated: #f8fafc;
+  --ji-border: #e2e8f0;
+  --ji-primary: #2563eb;
+  --ji-primary-hover: #1d4ed8;
+  --ji-secondary: #0891b2;
+  --ji-purple: #7c3aed;
+  --ji-success: #059669;
+  --ji-warning: #d97706;
+  --ji-danger: #dc2626;
+  --ji-text: #0f172a;
+  --ji-text-2: #64748b;
+  --ji-text-3: #94a3b8;
+  --ji-sidebar: #0f172a;
+  --ji-sidebar-text: #e2e8f0;
+  --ji-sidebar-muted: #94a3b8;
+  --ji-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --ji-overlay: rgba(244, 246, 250, 0.72);
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --ji-bg: #0b111b;
+  --ji-surface: #121c2b;
+  --ji-elevated: #182334;
+  --ji-border: #334155;
+  --ji-primary: #60a5fa;
+  --ji-primary-hover: #93c5fd;
+  --ji-secondary: #22d3ee;
+  --ji-purple: #a78bfa;
+  --ji-success: #34d399;
+  --ji-warning: #fbbf24;
+  --ji-danger: #f87171;
+  --ji-text: #e2e8f0;
+  --ji-text-2: #94a3b8;
+  --ji-text-3: #64748b;
+  --ji-sidebar: #020617;
+  --ji-sidebar-text: #e2e8f0;
+  --ji-sidebar-muted: #64748b;
+  --ji-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --ji-overlay: rgba(11, 17, 27, 0.7);
+}
+
+:root {
+  --ji-space-1: 4px;
+  --ji-space-2: 8px;
+  --ji-space-3: 12px;
+  --ji-space-4: 16px;
+  --ji-space-5: 24px;
+  --ji-space-6: 32px;
+  --ji-radius: 8px;
+  --ji-radius-lg: 8px;
+  --ji-sidebar-w: 224px;
+  --ji-sidebar-collapsed: 56px;
+  --ji-header: 60px;
+  --ji-font: Inter, "IBM Plex Sans", "Noto Sans", "Segoe UI", system-ui, sans-serif;
+  --ji-mono: "IBM Plex Mono", "Noto Sans Mono", ui-monospace, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--ji-bg);
+  color: var(--ji-text);
+  font-family: var(--ji-font);
+  transition: background-color 0.28s ease, color 0.28s ease;
+}
+
+#react-entry-point,
+#_dash-app-content {
+  min-height: 100vh;
+  background: var(--ji-bg);
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+.ji-icon-btn:focus-visible {
+  outline: 2px solid var(--ji-primary);
+  outline-offset: 2px;
+}
